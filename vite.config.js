@@ -7,7 +7,7 @@ export default defineConfig({
     port: 5173,
     proxy: {
       '/api': {
-        target: 'http://localhost:5000',
+        target: 'https://task-manager-backend-m94ikpv4a-rahul-yadavs-projects-f4d4be34.vercel.app',
         changeOrigin: true,
       },
     },
